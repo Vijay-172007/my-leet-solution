@@ -131,6 +131,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Vijay-172007/my-leet-solution/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Vijay-172007/my-leet-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/Vijay-172007/my-leet-solution/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Vijay-172007/my-leet-solution/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Vijay-172007/my-leet-solution/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Vijay-172007/my-leet-solution/tree/master/0125-valid-palindrome) |
@@ -154,6 +155,7 @@
 | [0018-4sum](https://github.com/Vijay-172007/my-leet-solution/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/Vijay-172007/my-leet-solution/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Vijay-172007/my-leet-solution/tree/master/0035-search-insert-position) |
+| [0049-group-anagrams](https://github.com/Vijay-172007/my-leet-solution/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Vijay-172007/my-leet-solution/tree/master/0053-maximum-subarray) |
 | [0059-spiral-matrix-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/Vijay-172007/my-leet-solution/tree/master/0066-plus-one) |
@@ -180,6 +182,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Vijay-172007/my-leet-solution/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/Vijay-172007/my-leet-solution/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Vijay-172007/my-leet-solution/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/0219-contains-duplicate-ii) |
@@ -205,6 +208,7 @@
 | [0015-3sum](https://github.com/Vijay-172007/my-leet-solution/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Vijay-172007/my-leet-solution/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Vijay-172007/my-leet-solution/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/Vijay-172007/my-leet-solution/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/Vijay-172007/my-leet-solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Vijay-172007/my-leet-solution/tree/master/0347-top-k-frequent-elements) |
