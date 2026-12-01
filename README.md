@@ -177,6 +177,7 @@
 | [0739-daily-temperatures](https://github.com/Vijay-172007/my-leet-solution/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/Vijay-172007/my-leet-solution/tree/master/1202-smallest-string-with-swaps) |
+| [1514-path-with-maximum-probability](https://github.com/Vijay-172007/my-leet-solution/tree/master/1514-path-with-maximum-probability) |
 | [1920-build-array-from-permutation](https://github.com/Vijay-172007/my-leet-solution/tree/master/1920-build-array-from-permutation) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vijay-172007/my-leet-solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Hash Table
@@ -313,6 +314,7 @@
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Vijay-172007/my-leet-solution/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/Vijay-172007/my-leet-solution/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/Vijay-172007/my-leet-solution/tree/master/1514-path-with-maximum-probability) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vijay-172007/my-leet-solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Doubly-Linked List
 |  |
@@ -338,6 +340,7 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Vijay-172007/my-leet-solution/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/Vijay-172007/my-leet-solution/tree/master/1514-path-with-maximum-probability) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vijay-172007/my-leet-solution/tree/master/1971-find-if-path-exists-in-graph) |
 ## Knapsack Problem
 |  |
@@ -371,8 +374,10 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Vijay-172007/my-leet-solution/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/Vijay-172007/my-leet-solution/tree/master/1514-path-with-maximum-probability) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Vijay-172007/my-leet-solution/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/Vijay-172007/my-leet-solution/tree/master/1514-path-with-maximum-probability) |
 <!---LeetCode Topics End-->
