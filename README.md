@@ -241,6 +241,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Vijay-172007/my-leet-solution/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Vijay-172007/my-leet-solution/tree/master/0094-binary-tree-inorder-traversal) |
+| [0232-implement-queue-using-stacks](https://github.com/Vijay-172007/my-leet-solution/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Vijay-172007/my-leet-solution/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/Vijay-172007/my-leet-solution/tree/master/0739-daily-temperatures) |
 ## Matrix
@@ -333,4 +334,12 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Vijay-172007/my-leet-solution/tree/master/0416-partition-equal-subset-sum) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Vijay-172007/my-leet-solution/tree/master/0232-implement-queue-using-stacks) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Vijay-172007/my-leet-solution/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
