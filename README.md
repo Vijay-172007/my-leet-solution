@@ -77,6 +77,7 @@
 | [0200-number-of-islands](https://github.com/Vijay-172007/my-leet-solution/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Vijay-172007/my-leet-solution/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vijay-172007/my-leet-solution/tree/master/0543-diameter-of-binary-tree) |
+| [0743-network-delay-time](https://github.com/Vijay-172007/my-leet-solution/tree/master/0743-network-delay-time) |
 | [1202-smallest-string-with-swaps](https://github.com/Vijay-172007/my-leet-solution/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vijay-172007/my-leet-solution/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
@@ -89,6 +90,7 @@
 | [0112-path-sum](https://github.com/Vijay-172007/my-leet-solution/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/Vijay-172007/my-leet-solution/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Vijay-172007/my-leet-solution/tree/master/0226-invert-binary-tree) |
+| [0743-network-delay-time](https://github.com/Vijay-172007/my-leet-solution/tree/master/0743-network-delay-time) |
 | [1202-smallest-string-with-swaps](https://github.com/Vijay-172007/my-leet-solution/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vijay-172007/my-leet-solution/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -306,6 +308,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Vijay-172007/my-leet-solution/tree/master/0347-top-k-frequent-elements) |
+| [0743-network-delay-time](https://github.com/Vijay-172007/my-leet-solution/tree/master/0743-network-delay-time) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vijay-172007/my-leet-solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Doubly-Linked List
 |  |
@@ -330,6 +333,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/Vijay-172007/my-leet-solution/tree/master/0743-network-delay-time) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vijay-172007/my-leet-solution/tree/master/1971-find-if-path-exists-in-graph) |
 ## Knapsack Problem
 |  |
@@ -359,4 +363,12 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Vijay-172007/my-leet-solution/tree/master/0347-top-k-frequent-elements) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Vijay-172007/my-leet-solution/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Vijay-172007/my-leet-solution/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
