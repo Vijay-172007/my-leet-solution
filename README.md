@@ -166,6 +166,7 @@
 | [0283-move-zeroes](https://github.com/Vijay-172007/my-leet-solution/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Vijay-172007/my-leet-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/Vijay-172007/my-leet-solution/tree/master/0416-partition-equal-subset-sum) |
 | [0739-daily-temperatures](https://github.com/Vijay-172007/my-leet-solution/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/Vijay-172007/my-leet-solution/tree/master/1202-smallest-string-with-swaps) |
@@ -274,6 +275,7 @@
 | [0118-pascals-triangle](https://github.com/Vijay-172007/my-leet-solution/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Vijay-172007/my-leet-solution/tree/master/0120-triangle) |
+| [0416-partition-equal-subset-sum](https://github.com/Vijay-172007/my-leet-solution/tree/master/0416-partition-equal-subset-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/Vijay-172007/my-leet-solution/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
@@ -321,4 +323,12 @@
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vijay-172007/my-leet-solution/tree/master/1971-find-if-path-exists-in-graph) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Vijay-172007/my-leet-solution/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Vijay-172007/my-leet-solution/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
