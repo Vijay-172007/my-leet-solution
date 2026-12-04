@@ -122,6 +122,7 @@
 | [0027-remove-element](https://github.com/Vijay-172007/my-leet-solution/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Vijay-172007/my-leet-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/Vijay-172007/my-leet-solution/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/Vijay-172007/my-leet-solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Vijay-172007/my-leet-solution/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Vijay-172007/my-leet-solution/tree/master/0141-linked-list-cycle) |
@@ -170,6 +171,7 @@
 | [0053-maximum-subarray](https://github.com/Vijay-172007/my-leet-solution/tree/master/0053-maximum-subarray) |
 | [0059-spiral-matrix-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/Vijay-172007/my-leet-solution/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/Vijay-172007/my-leet-solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vijay-172007/my-leet-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Vijay-172007/my-leet-solution/tree/master/0118-pascals-triangle) |
@@ -232,6 +234,7 @@
 | [0016-3sum-closest](https://github.com/Vijay-172007/my-leet-solution/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Vijay-172007/my-leet-solution/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Vijay-172007/my-leet-solution/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/Vijay-172007/my-leet-solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/Vijay-172007/my-leet-solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Vijay-172007/my-leet-solution/tree/master/0347-top-k-frequent-elements) |
@@ -431,4 +434,12 @@
 | ------- |
 | [0724-find-pivot-index](https://github.com/Vijay-172007/my-leet-solution/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/1480-running-sum-of-1d-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Vijay-172007/my-leet-solution/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Vijay-172007/my-leet-solution/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
