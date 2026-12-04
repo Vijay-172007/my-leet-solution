@@ -14,6 +14,7 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Vijay-172007/my-leet-solution/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vijay-172007/my-leet-solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0141-linked-list-cycle](https://github.com/Vijay-172007/my-leet-solution/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Vijay-172007/my-leet-solution/tree/master/0146-lru-cache) |
 | [0203-remove-linked-list-elements](https://github.com/Vijay-172007/my-leet-solution/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Vijay-172007/my-leet-solution/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Vijay-172007/my-leet-solution/tree/master/0234-palindrome-linked-list) |
@@ -196,6 +197,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/Vijay-172007/my-leet-solution/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/Vijay-172007/my-leet-solution/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Vijay-172007/my-leet-solution/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/Vijay-172007/my-leet-solution/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Vijay-172007/my-leet-solution/tree/master/0268-missing-number) |
@@ -338,6 +340,7 @@
 ## Doubly-Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Vijay-172007/my-leet-solution/tree/master/0146-lru-cache) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vijay-172007/my-leet-solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Ordered Set
 |  |
@@ -373,6 +376,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Vijay-172007/my-leet-solution/tree/master/0146-lru-cache) |
 | [0232-implement-queue-using-stacks](https://github.com/Vijay-172007/my-leet-solution/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
