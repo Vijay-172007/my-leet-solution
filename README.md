@@ -180,6 +180,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Vijay-172007/my-leet-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/Vijay-172007/my-leet-solution/tree/master/0416-partition-equal-subset-sum) |
+| [0724-find-pivot-index](https://github.com/Vijay-172007/my-leet-solution/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Vijay-172007/my-leet-solution/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/Vijay-172007/my-leet-solution/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/0977-squares-of-a-sorted-array) |
@@ -402,4 +403,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Vijay-172007/my-leet-solution/tree/master/0207-course-schedule) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/Vijay-172007/my-leet-solution/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
