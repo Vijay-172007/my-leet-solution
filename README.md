@@ -37,6 +37,7 @@
 | [0326-power-of-three](https://github.com/Vijay-172007/my-leet-solution/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Vijay-172007/my-leet-solution/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/Vijay-172007/my-leet-solution/tree/master/0412-fizz-buzz) |
+| [0781-rabbits-in-forest](https://github.com/Vijay-172007/my-leet-solution/tree/master/0781-rabbits-in-forest) |
 | [1137-n-th-tribonacci-number](https://github.com/Vijay-172007/my-leet-solution/tree/master/1137-n-th-tribonacci-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Vijay-172007/my-leet-solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1447-simplified-fractions](https://github.com/Vijay-172007/my-leet-solution/tree/master/1447-simplified-fractions) |
@@ -187,6 +188,7 @@
 | [0724-find-pivot-index](https://github.com/Vijay-172007/my-leet-solution/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Vijay-172007/my-leet-solution/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/Vijay-172007/my-leet-solution/tree/master/0739-daily-temperatures) |
+| [0781-rabbits-in-forest](https://github.com/Vijay-172007/my-leet-solution/tree/master/0781-rabbits-in-forest) |
 | [0977-squares-of-a-sorted-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/Vijay-172007/my-leet-solution/tree/master/1202-smallest-string-with-swaps) |
 | [1514-path-with-maximum-probability](https://github.com/Vijay-172007/my-leet-solution/tree/master/1514-path-with-maximum-probability) |
@@ -206,6 +208,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Vijay-172007/my-leet-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/Vijay-172007/my-leet-solution/tree/master/0451-sort-characters-by-frequency) |
+| [0781-rabbits-in-forest](https://github.com/Vijay-172007/my-leet-solution/tree/master/0781-rabbits-in-forest) |
 | [1202-smallest-string-with-swaps](https://github.com/Vijay-172007/my-leet-solution/tree/master/1202-smallest-string-with-swaps) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vijay-172007/my-leet-solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Binary Search
@@ -296,6 +299,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Vijay-172007/my-leet-solution/tree/master/0011-container-with-most-water) |
+| [0781-rabbits-in-forest](https://github.com/Vijay-172007/my-leet-solution/tree/master/0781-rabbits-in-forest) |
 ## Union-Find
 |  |
 | ------- |
