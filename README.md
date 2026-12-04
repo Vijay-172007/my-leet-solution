@@ -191,6 +191,7 @@
 | [0781-rabbits-in-forest](https://github.com/Vijay-172007/my-leet-solution/tree/master/0781-rabbits-in-forest) |
 | [0977-squares-of-a-sorted-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/Vijay-172007/my-leet-solution/tree/master/1202-smallest-string-with-swaps) |
+| [1480-running-sum-of-1d-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/1480-running-sum-of-1d-array) |
 | [1514-path-with-maximum-probability](https://github.com/Vijay-172007/my-leet-solution/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/1901-find-a-peak-element-ii) |
 | [1920-build-array-from-permutation](https://github.com/Vijay-172007/my-leet-solution/tree/master/1920-build-array-from-permutation) |
@@ -424,4 +425,5 @@
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Vijay-172007/my-leet-solution/tree/master/0724-find-pivot-index) |
+| [1480-running-sum-of-1d-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
