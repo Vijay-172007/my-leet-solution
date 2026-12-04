@@ -186,6 +186,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Vijay-172007/my-leet-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/Vijay-172007/my-leet-solution/tree/master/1202-smallest-string-with-swaps) |
 | [1514-path-with-maximum-probability](https://github.com/Vijay-172007/my-leet-solution/tree/master/1514-path-with-maximum-probability) |
+| [1901-find-a-peak-element-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/1901-find-a-peak-element-ii) |
 | [1920-build-array-from-permutation](https://github.com/Vijay-172007/my-leet-solution/tree/master/1920-build-array-from-permutation) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vijay-172007/my-leet-solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Hash Table
@@ -212,6 +213,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Vijay-172007/my-leet-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0374-guess-number-higher-or-lower](https://github.com/Vijay-172007/my-leet-solution/tree/master/0374-guess-number-higher-or-lower) |
+| [1901-find-a-peak-element-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/1901-find-a-peak-element-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -272,6 +274,7 @@
 | [0200-number-of-islands](https://github.com/Vijay-172007/my-leet-solution/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/Vijay-172007/my-leet-solution/tree/master/0733-flood-fill) |
+| [1901-find-a-peak-element-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/1901-find-a-peak-element-ii) |
 ## Simulation
 |  |
 | ------- |
