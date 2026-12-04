@@ -148,6 +148,7 @@
 | [1108-defanging-an-ip-address](https://github.com/Vijay-172007/my-leet-solution/tree/master/1108-defanging-an-ip-address) |
 | [1202-smallest-string-with-swaps](https://github.com/Vijay-172007/my-leet-solution/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/Vijay-172007/my-leet-solution/tree/master/1447-simplified-fractions) |
+| [2288-apply-discount-to-prices](https://github.com/Vijay-172007/my-leet-solution/tree/master/2288-apply-discount-to-prices) |
 ## String Matching
 |  |
 | ------- |
