@@ -143,6 +143,7 @@
 | [0412-fizz-buzz](https://github.com/Vijay-172007/my-leet-solution/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/Vijay-172007/my-leet-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0541-reverse-string-ii](https://github.com/Vijay-172007/my-leet-solution/tree/master/0541-reverse-string-ii) |
+| [0551-student-attendance-record-i](https://github.com/Vijay-172007/my-leet-solution/tree/master/0551-student-attendance-record-i) |
 | [0709-to-lower-case](https://github.com/Vijay-172007/my-leet-solution/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/Vijay-172007/my-leet-solution/tree/master/1108-defanging-an-ip-address) |
 | [1202-smallest-string-with-swaps](https://github.com/Vijay-172007/my-leet-solution/tree/master/1202-smallest-string-with-swaps) |
